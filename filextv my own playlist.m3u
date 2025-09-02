@@ -1,0 +1,349 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="PK | HUM TV  HD" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hum_tv_pk.png" group-title="PAKISTAN ➾ DRAMA",PK | HUM TV  HD
+http://filex.tv:8080/live/Home329/Sohailhome/110033.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | HUM TV HD" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hum_tv_pk.png" group-title="PAKISTAN ➾ DRAMA",PK | HUM TV HD
+http://filex.tv:8080/live/Home329/Sohailhome/110034.m3u8
+#EXTINF:-1 tvg-id="HUM EUROPE.pk" tvg-name="PK | HUM Europe HD" tvg-logo="" group-title="PAKISTAN ➾ DRAMA",PK | HUM Europe HD
+http://filex.tv:8080/live/Home329/Sohailhome/480443.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | ARY Digital HD" tvg-logo="https://www.lyngsat.com/logo/tv/aa/ary_digital_asia.png" group-title="PAKISTAN ➾ DRAMA",PK | ARY Digital HD
+http://filex.tv:8080/live/Home329/Sohailhome/110036.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | ARY Digital HD" tvg-logo="https://www.lyngsat.com/logo/tv/aa/ary_digital_asia.png" group-title="PAKISTAN ➾ DRAMA",PK | ARY Digital HD
+http://filex.tv:8080/live/Home329/Sohailhome/110038.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | GEO Entertainment HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/geo_tv_me.png" group-title="PAKISTAN ➾ DRAMA",PK | GEO Entertainment HD
+http://filex.tv:8080/live/Home329/Sohailhome/110040.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | GEO Entertainment HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/geo_tv_me.png" group-title="PAKISTAN ➾ DRAMA",PK | GEO Entertainment HD
+http://filex.tv:8080/live/Home329/Sohailhome/110041.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | BOL Entertainment  HD" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bol-entertainment-pk.png" group-title="PAKISTAN ➾ DRAMA",PK | BOL Entertainment  HD
+http://filex.tv:8080/live/Home329/Sohailhome/110043.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | BOL Entertainment HD" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bol-entertainment-pk.png" group-title="PAKISTAN ➾ DRAMA",PK | BOL Entertainment HD
+http://filex.tv:8080/live/Home329/Sohailhome/110044.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | Green TV HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/green-entertainment-pk.png" group-title="PAKISTAN ➾ DRAMA",PK | Green TV HD
+http://filex.tv:8080/live/Home329/Sohailhome/110094.m3u8
+#EXTINF:-1 tvg-id="92 News.pk" tvg-name="PK | 92 NEWS  HD" tvg-logo="https://www.lyngsat.com/logo/tv/num/92-news-pk.png" group-title="PAKISTAN ➾ NEWS",PK | 92 NEWS  HD
+http://filex.tv:8080/live/Home329/Sohailhome/52034.m3u8
+#EXTINF:-1 tvg-id="92 News.pk" tvg-name="PK | 92 NEWS HD" tvg-logo="https://www.lyngsat.com/logo/tv/num/92-news-pk.png" group-title="PAKISTAN ➾ NEWS",PK | 92 NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/52035.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | ARY NEWS  HD" tvg-logo="https://www.lyngsat.com/logo/tv/aa/ary_news_asia.png" group-title="PAKISTAN ➾ NEWS",PK | ARY NEWS  HD
+http://filex.tv:8080/live/Home329/Sohailhome/52042.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | ARY NEWS HD" tvg-logo="https://www.lyngsat.com/logo/tv/aa/ary_news_asia.png" group-title="PAKISTAN ➾ NEWS",PK | ARY NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/52043.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | GEO NEWS  HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/geo_tv_me.png" group-title="PAKISTAN ➾ NEWS",PK | GEO NEWS  HD
+http://filex.tv:8080/live/Home329/Sohailhome/52040.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | GEO NEWS HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/geo_tv_me.png" group-title="PAKISTAN ➾ NEWS",PK | GEO NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/52041.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | BOL NEWS HD" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bol_news_pk.png" group-title="PAKISTAN ➾ NEWS",PK | BOL NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/52036.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | BOL NEWS HD" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bol_news_pk.png" group-title="PAKISTAN ➾ NEWS",PK | BOL NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/52037.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | ARY Digital 4K HD" tvg-logo="https://www.lyngsat.com/logo/tv/aa/ary_digital_asia.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | ARY Digital 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246590.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | GEO ENT 4K HD" tvg-logo="https://www.lyngsat.com/logo/corp/gg/geo_tv_network.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | GEO ENT 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246595.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | AAN TV 4K HD" tvg-logo="https://www.lyngsat.com/logo/tv/aa/aan-tv-pk.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | AAN TV 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246584.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | MUN TV 4K HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mun-tv-pk.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | MUN TV 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246615.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | Green ENT 4K HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/green-entertainment-pk.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | Green ENT 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246611.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | BOL ENT 4K HD" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bol-entertainment-pk.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | BOL ENT 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246591.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PK | HUM TV 4K HD" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hum_tv_pk.png" group-title="PAKISTAN ➾ DRAMA 4K",PK | HUM TV 4K HD
+http://filex.tv:8080/live/Home329/Sohailhome/246620.m3u8
+#EXTINF:-1 tvg-id="Nat Geo Wild" tvg-name="IN | NAT GEO WILD Hindi HD" tvg-logo="https://seeklogo.com/images/N/nat-geo-wild-logo-CFB1305DCD-seeklogo.com.png" group-title="IN ➾ ALL DISCOVERY",IN | NAT GEO WILD Hindi HD
+http://filex.tv:8080/live/Home329/Sohailhome/246727.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="IN | National GEO HD (hindi)" tvg-logo="https://seeklogo.com/images/N/National_Geographic-logo-A43277202F-seeklogo.com.png" group-title="IN ➾ ALL DISCOVERY",IN | National GEO HD (hindi)
+http://filex.tv:8080/live/Home329/Sohailhome/246739.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="IN | BBC Earth Hindi HD" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bbc-earth-uk.png" group-title="IN ➾ ALL DISCOVERY",IN | BBC Earth Hindi HD
+http://filex.tv:8080/live/Home329/Sohailhome/246729.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="IN | Animal Planet Hindi HD" tvg-logo="https://1000logos.net/wp-content/uploads/2023/01/Animal-Planet-logo.png" group-title="IN ➾ ALL DISCOVERY",IN | Animal Planet Hindi HD
+http://filex.tv:8080/live/Home329/Sohailhome/246719.m3u8
+#EXTINF:-1 tvg-id="Investigation Discovery" tvg-name="IN | Investigation Discovery Hindi HD" tvg-logo="https://www.lyngsat.com/logo/tv/ii/investigation-discovery-us.png" group-title="IN ➾ ALL DISCOVERY",IN | Investigation Discovery Hindi HD
+http://filex.tv:8080/live/Home329/Sohailhome/246737.m3u8
+#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="IN | Discovery HD (hindi)" tvg-logo="https://www.lyngsat.com/logo/tv/dd/discovery-channel-east-us.png" group-title="IN ➾ ALL DISCOVERY",IN | Discovery HD (hindi)
+http://filex.tv:8080/live/Home329/Sohailhome/246733.m3u8
+#EXTINF:-1 tvg-id="Discovery Science" tvg-name="IN | Discovery Science Hindi HD" tvg-logo="https://www.lyngsat.com/logo/tv/dd/discovery_science_in.png" group-title="IN ➾ ALL DISCOVERY",IN | Discovery Science Hindi HD
+http://filex.tv:8080/live/Home329/Sohailhome/246735.m3u8
+#EXTINF:-1 tvg-id="Travel XP - 4K" tvg-name="IN | Travel XP HD (hindi)" tvg-logo="" group-title="IN ➾ ALL DISCOVERY",IN | Travel XP HD (hindi)
+http://filex.tv:8080/live/Home329/Sohailhome/531338.m3u8
+#EXTINF:-1 tvg-id="Discovery Turbo" tvg-name="IN | Discovery Turbo Hindi HD" tvg-logo="http://14.192.144.8:80/images/cc8f333e810a0b724f1887dfc7e2f58e.png" group-title="IN ➾ ALL DISCOVERY",IN | Discovery Turbo Hindi HD
+http://filex.tv:8080/live/Home329/Sohailhome/246745.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="IN-tm | D2H Discovery FHD" tvg-logo="https://rolextv.one:443/images/6V5xLHhnyAOLE46BPlgdfUYWIDVFRJi0XS-TlwV0UpWoxfpr8FT4_o-3LNNtrAMGkWPIIn4xtV-PTGrTsyMUJqnjaXd7-pUBWYqsD9Jktqo.png" group-title="IN ➾ TAMIL",IN-tm | D2H Discovery FHD
+http://filex.tv:8080/live/Home329/Sohailhome/520321.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Afcon 1 HD" tvg-logo="http://s3.i3ns.net/cs/etc/blank-icon.png" group-title="Qatar ➾ Sports",QA: BEIN Afcon 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332929.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Afcon 2 HD" tvg-logo="http://s3.i3ns.net/cs/etc/blank-icon.png" group-title="Qatar ➾ Sports",QA: BEIN Afcon 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332930.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/8aff9f98a00e5859162fd8e3f8e13ff3.jpg" group-title="Qatar ➾ Sports",QA: BEIN Sports HD
+http://filex.tv:8080/live/Home329/Sohailhome/332931.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/72095cc224b3bf8c2b76b69f41363823.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332932.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/31f6dbe34a61abb6cadc5a13d54d8b4d.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332933.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2020-04/e44c1ec620401a2f6238c2c24ccd6c58.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332934.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/0dea19dc983ea75ced697dfaa4c47d85.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332935.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 5 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/b6c7110b7a880c716cb68073a5df5d90.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 5 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332936.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 6 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/3ad0c2b25e878d21a2e3820b0c43a447.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 6 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332937.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 7 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/f823bec52bbeb99de40933222aed1f4f.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 7 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332938.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 8 HD" tvg-logo="http://s3.i3ns.net/cs/etc/blank-icon.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 8 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332939.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports 9 HD" tvg-logo="http://s3.i3ns.net/cs/etc/blank-icon.png" group-title="Qatar ➾ Sports",QA: BEIN Sports 9 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332940.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports English 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/076e8935ff1715e7ebc42f5f23b9b152.png" group-title="Qatar ➾ Sports",QA: BEIN Sports English 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332941.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports English 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/33be90fdfdbfbf011c3e65d621196ec8.png" group-title="Qatar ➾ Sports",QA: BEIN Sports English 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332942.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports English 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/724539660042a9755e6c7d5dafef0a55.png" group-title="Qatar ➾ Sports",QA: BEIN Sports English 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332943.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports Global HD" tvg-logo="http://s3.i3ns.net/cs/etc/blank-icon.png" group-title="Qatar ➾ Sports",QA: BEIN Sports Global HD
+http://filex.tv:8080/live/Home329/Sohailhome/332944.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports NEWS HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2020-04/d63c52c264be612fb3cfb58e2b1f6090.png" group-title="Qatar ➾ Sports",QA: BEIN Sports NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/332945.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports Premium 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/f8dc1d4d49006fbed81fb539bc89cde9.png" group-title="Qatar ➾ Sports",QA: BEIN Sports Premium 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332946.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports XTRA 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/fb2314ef37b5afab01fff884f691f101.jpg" group-title="Qatar ➾ Sports",QA: BEIN Sports XTRA 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332947.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Sports XTRA 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/1c82a29d4cd31c80c4afe5693af065f8.jpg" group-title="Qatar ➾ Sports",QA: BEIN Sports XTRA 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332948.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN BOX Office 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/a1785416ae7e6dbb932232bb1ad4e6cd.jpg" group-title="Qatar ➾ Movie",QA: BEIN BOX Office 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332899.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN BOX Office 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-08/426ffd6c8884d86ebf2eab9424aec0c8.png" group-title="Qatar ➾ Movie",QA: BEIN BOX Office 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332900.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Drama 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/752642b37938786f6aa7c4a541a4d88a.jpg" group-title="Qatar ➾ Movie",QA: BEIN Drama 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332901.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Movies Action 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/f53fed0173cd3832fe7cda3ff10e106e.png" group-title="Qatar ➾ Movie",QA: BEIN Movies Action 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332902.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Movies Drama 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/14fdcdb04d6dedc02d4c5da6b8799ac9.png" group-title="Qatar ➾ Movie",QA: BEIN Movies Drama 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332903.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Movies Family 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/3ea0e8888e4246635f275548efadf3fa.png" group-title="Qatar ➾ Movie",QA: BEIN Movies Family 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332904.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Movies Premiere 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/5e38160e63541c3247432ad7cd12e674.jpg" group-title="Qatar ➾ Movie",QA: BEIN Movies Premiere 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332905.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Series 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/6306dcf5a1a9da5240d1a3952f822936.png" group-title="Qatar ➾ Movie",QA: BEIN Series 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332906.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Series 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/a1b0e8b1557f00883b0f6709d6d54e33.png" group-title="Qatar ➾ Movie",QA: BEIN Series 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/332907.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QA: BEIN Gourmet HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-08/3ed2da3eb57b68e64b3c86821ca6201e.png" group-title="Qatar ➾ LifeStyle",QA: BEIN Gourmet HD
+http://filex.tv:8080/live/Home329/Sohailhome/332918.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="US: BEIN Sports HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/b6ce2426cc52ca48e337dd2a263ccb21.jpg" group-title="USA ➾ SPORTS",US: BEIN Sports HD
+http://filex.tv:8080/live/Home329/Sohailhome/291592.m3u8
+#EXTINF:-1 tvg-id="blueSport2.ch" tvg-name="US: BEIN Sports 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-08/36c8a2f7e977b190633248afab44b0be.png" group-title="USA ➾ SPORTS",US: BEIN Sports 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/291593.m3u8
+#EXTINF:-1 tvg-id="beINSport3.fr" tvg-name="US: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-08/d633a8820b5347f07f377b0961e49033.png" group-title="USA ➾ SPORTS",US: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/291594.m3u8
+#EXTINF:-1 tvg-id="My Sport 4 FHD" tvg-name="US: BEIN Sports 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/968b2561d3ef02a84e6761d4d914db6a.png" group-title="USA ➾ SPORTS",US: BEIN Sports 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/291595.m3u8
+#EXTINF:-1 tvg-id="My Sport 5 FHD" tvg-name="US: BEIN Sports 5 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/143beddb5ede0e1f1c962d27225f73e8.png" group-title="USA ➾ SPORTS",US: BEIN Sports 5 HD
+http://filex.tv:8080/live/Home329/Sohailhome/291596.m3u8
+#EXTINF:-1 tvg-id="My Sport 6 FHD" tvg-name="US: BEIN Sports 6 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/508c7fe8551803cd75658da2876e94c9.png" group-title="USA ➾ SPORTS",US: BEIN Sports 6 HD
+http://filex.tv:8080/live/Home329/Sohailhome/291597.m3u8
+#EXTINF:-1 tvg-id="My Sport 7 FHD" tvg-name="US: BEIN Sports 7 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/35bdc00f1836b7669f614ffa005537c1.png" group-title="USA ➾ SPORTS",US: BEIN Sports 7 HD
+http://filex.tv:8080/live/Home329/Sohailhome/291598.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="US: BEIN Sports USA HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/1af633ac21f674213181b644bd010f25.png" group-title="USA ➾ SPORTS",US: BEIN Sports USA HD
+http://filex.tv:8080/live/Home329/Sohailhome/291599.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CA: BEIN Sports HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/7c07efb5599972e022017294d3666dbc.png" group-title="Canada ➾ Football",CA: BEIN Sports HD
+http://filex.tv:8080/live/Home329/Sohailhome/290701.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/d1e2a161fa7650f78d827bb7e8cd3c21.png" group-title="France",FR: BEIN Sports MAX 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301996.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 5 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/c8cadfdb308ce51abcaac8220528833e.png" group-title="France",FR: BEIN Sports MAX 5 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301997.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 10 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/188bf35c841af13de45c2cf86e7438b5.png" group-title="France",FR: BEIN Sports MAX 10 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301998.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/d40f4a64bc712ca477fcb4e7412b5ccc.png" group-title="France ➾ Football",FR: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301958.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/0546311aed22a274b1e87d23c33dd475.png" group-title="France ➾ Football",FR: BEIN Sports 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301959.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/e36554e2468737a5a1e4a41112d673a5.png" group-title="France ➾ Football",FR: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301960.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 6 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/6250ce9aa48d84200378db8e1c293ecb.png" group-title="France ➾ Sports",FR: BEIN Sports MAX 6 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301881.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 7 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/b2834f48777b3cd3bd463f5f88a80a2d.png" group-title="France ➾ Sports",FR: BEIN Sports MAX 7 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301882.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 8 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/7b8e9459b28777e8b6123dd030b7b88d.png" group-title="France ➾ Sports",FR: BEIN Sports MAX 8 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301883.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN Sports MAX 9 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/6373a7564fe06eaffa6429200895b1ab.png" group-title="France ➾ Sports",FR: BEIN Sports MAX 9 HD
+http://filex.tv:8080/live/Home329/Sohailhome/301884.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/de22be100229320ab6edcdce8de7ba64.png" group-title="Turkey ➾ Sports",TR: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317174.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/9e0d289e6b96b75e073d74cae50fc8a4.png" group-title="Turkey ➾ Sports",TR: BEIN Sports 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317175.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/f7d20955aa9bafdb1a3f750f81e15bc9.png" group-title="Turkey ➾ Sports",TR: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317176.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/c3c50392388c5ec0a094ab2fdb13c874.png" group-title="Turkey ➾ Sports",TR: BEIN Sports 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317177.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports 5 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-11/6b3c1cbcf5f09bb55850d7f309ef5b44.png" group-title="Turkey ➾ Sports",TR: BEIN Sports 5 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317178.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports Haber HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/14b924d7b7ab9bac07505c7bd792ade1.png" group-title="Turkey ➾ Sports",TR: BEIN Sports Haber HD
+http://filex.tv:8080/live/Home329/Sohailhome/317179.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports MAX 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/d53f40a54a2315cb05e9aa96d1061a49.png" group-title="Turkey ➾ Sports",TR: BEIN Sports MAX 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317180.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Sports MAX 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/7e39fd24865d2511ff67d711c6e0635d.png" group-title="Turkey ➾ Sports",TR: BEIN Sports MAX 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317181.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN BOX Office 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/bd21663ad8c4d4c1ac6440b3f40ba746.png" group-title="Turkey ➾ Movie",TR: BEIN BOX Office 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/316995.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN BOX Office 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/adea4a88280fb88d0c2232343a33a69e.png" group-title="Turkey ➾ Movie",TR: BEIN BOX Office 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/316996.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN BOX Office 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/661d76fd2683c5c3a355f92d2e71afc5.png" group-title="Turkey ➾ Movie",TR: BEIN BOX Office 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/316997.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN BOX Office TURK HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/f35c4aa1c5be07033c105aa2a264ee99.png" group-title="Turkey ➾ Movie",TR: BEIN BOX Office TURK HD
+http://filex.tv:8080/live/Home329/Sohailhome/316998.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Movies Action HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/ca1d2bb923338f5d520918b981135d91.png" group-title="Turkey ➾ Movie",TR: BEIN Movies Action HD
+http://filex.tv:8080/live/Home329/Sohailhome/316999.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Movies Family HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/75e47808eb64b20e1611e171c8a17339.png" group-title="Turkey ➾ Movie",TR: BEIN Movies Family HD
+http://filex.tv:8080/live/Home329/Sohailhome/317000.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Movies Premiere HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/4c2308f19e292f658c25f7eeb320302c.png" group-title="Turkey ➾ Movie",TR: BEIN Movies Premiere HD
+http://filex.tv:8080/live/Home329/Sohailhome/317001.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Movies Premiere 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/8132ccbeac2354ea63bf6b409a16a261.png" group-title="Turkey ➾ Movie",TR: BEIN Movies Premiere 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317002.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Movies Stars HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/56d0118fa3eedb7b7ec361b78a1cd3e4.png" group-title="Turkey ➾ Movie",TR: BEIN Movies Stars HD
+http://filex.tv:8080/live/Home329/Sohailhome/317003.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Movies TURK HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/cdb8893f36235adb4e32d276d5a5d3fb.png" group-title="Turkey ➾ Movie",TR: BEIN Movies TURK HD
+http://filex.tv:8080/live/Home329/Sohailhome/317004.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Series 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/d248d175de659f0813a02e9134d18b6b.png" group-title="Turkey ➾ Movie",TR: BEIN Series 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317005.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Series 2 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/b356d48dffa753ebf6b5ae6f31ff71c0.png" group-title="Turkey ➾ Movie",TR: BEIN Series 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317006.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Series 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ad65c62b7bfe6448570dfe2996b17f04.png" group-title="Turkey ➾ Movie",TR: BEIN Series 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317007.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Series 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/9abe75f1c9ee476a5d033cf5ceca6cad.png" group-title="Turkey ➾ Movie",TR: BEIN Series 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/317008.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Series Comedy HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/adf92f2916a0009d7b4f31870656b093.png" group-title="Turkey ➾ Movie",TR: BEIN Series Comedy HD
+http://filex.tv:8080/live/Home329/Sohailhome/317009.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN IZ HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/6e3828293e36f3cc45e82b169e6590e8.png" group-title="Turkey ➾ LifeStyle",TR: BEIN IZ HD
+http://filex.tv:8080/live/Home329/Sohailhome/317205.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN Gurme HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/ae6ed623d37a8ee71af209e2cc08d22e.png" group-title="Turkey ➾ Food",TR: BEIN Gurme HD
+http://filex.tv:8080/live/Home329/Sohailhome/317268.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN BOX Office 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-09/2e2bd5ae938e87eb279c657811c09466.jpg" group-title="ARABE",AR: BEIN BOX Office 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/506440.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PH: BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/43bbde4fc0ae1f73eaa8e63f96c0a975.png" group-title="PH ➾ PHILIPPINES",PH: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/290857.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PH: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/fde470ee5be4764508af7ca066be9694.png" group-title="PH ➾ PHILIPPINES",PH: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/290858.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LA: BEIN Sports N HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-08/aea02a4b267193542fd66b9923f73861.png" group-title="Latino",LA: BEIN Sports N HD
+http://filex.tv:8080/live/Home329/Sohailhome/303257.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ID: BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/0df06bc563f4f3bf615dc3ea7e55fb8c.png" group-title="Indonesia",ID: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/302214.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ID: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ba5a124ab816d4a371da240396786a62.png" group-title="Indonesia",ID: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/302215.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ID: BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-02/60151b52e1e8004606612eeb01f3fbde.png" group-title="Indonesia",ID: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/501229.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ID: BEIN Sports 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-02/6f82a20e6cb25273d24618f5a8c98458.png" group-title="Indonesia",ID: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/501230.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Perks of Being a Wallflower (2012)" tvg-logo="" group-title="DRAMA ➾ MOVIES",The Perks of Being a Wallflower (2012)
+http://filex.tv:8080/movie/Home329/Sohailhome/493906.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Giants Being Lonely (2019)" tvg-logo="" group-title="DRAMA ➾ MOVIES",Giants Being Lonely (2019)
+http://filex.tv:8080/movie/Home329/Sohailhome/491488.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being the Ricardos (2021)" tvg-logo="" group-title="DRAMA ➾ MOVIES",Being the Ricardos (2021)
+http://filex.tv:8080/movie/Home329/Sohailhome/490476.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Flynn (2012)" tvg-logo="" group-title="DRAMA ➾ MOVIES",Being Flynn (2012)
+http://filex.tv:8080/movie/Home329/Sohailhome/490475.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Being Dead (2021)" tvg-logo="" group-title="DRAMA ➾ MOVIES",Being Dead (2021)
+http://filex.tv:8080/movie/Home329/Sohailhome/490474.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Charlie (2015)" tvg-logo="" group-title="DRAMA ➾ MOVIES",Being Charlie (2015)
+http://filex.tv:8080/movie/Home329/Sohailhome/490473.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Being (2020)" tvg-logo="" group-title="DRAMA ➾ MOVIES",Being (2020)
+http://filex.tv:8080/movie/Home329/Sohailhome/490472.mp4
+#EXTINF:-1 tvg-id="" tvg-name="EN: The Unbearable Lightness Of Being" tvg-logo="" group-title="ENGLISH ➾ MOVIES (VIP)",EN: The Unbearable Lightness Of Being
+http://filex.tv:8080/movie/Home329/Sohailhome/310821.mp4
+#EXTINF:-1 tvg-id="" tvg-name="EN: Being Frank The Chris Sievey Story" tvg-logo="" group-title="ENGLISH ➾ MOVIES (VIP)",EN: Being Frank The Chris Sievey Story
+http://filex.tv:8080/movie/Home329/Sohailhome/309761.mkv
+#EXTINF:-1 tvg-id="" tvg-name="EN: Being Frank" tvg-logo="" group-title="ENGLISH ➾ MOVIES (VIP)",EN: Being Frank
+http://filex.tv:8080/movie/Home329/Sohailhome/308943.mkv
+#EXTINF:-1 tvg-id="" tvg-name="EN: The Importance Of Being Oscar" tvg-logo="" group-title="ENGLISH ➾ MOVIES (VIP)",EN: The Importance Of Being Oscar
+http://filex.tv:8080/movie/Home329/Sohailhome/308346.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Beautiful Beings" tvg-logo="" group-title="ENGLISH ➾ MOVIES 2 ",Beautiful Beings
+http://filex.tv:8080/movie/Home329/Sohailhome/272795.mkv
+#EXTINF:-1 tvg-id="" tvg-name="DE: Housesitter Luegen Haben Schoene Beine" tvg-logo="" group-title="GERMANY ➾ MOVIES",DE: Housesitter Luegen Haben Schoene Beine
+http://filex.tv:8080/movie/Home329/Sohailhome/173197.mkv
+#EXTINF:-1 tvg-id="" tvg-name="DE: Being The Ricardos" tvg-logo="" group-title="GERMANY ➾ MOVIES",DE: Being The Ricardos
+http://filex.tv:8080/movie/Home329/Sohailhome/171368.mkv
+#EXTINF:-1 tvg-id="" tvg-name="DE: The Trouble With Being Born" tvg-logo="" group-title="GERMANY ➾ MOVIES",DE: The Trouble With Being Born
+http://filex.tv:8080/movie/Home329/Sohailhome/171278.mkv
+#EXTINF:-1 tvg-id="" tvg-name="FR: Being The Ricardos" tvg-logo="" group-title="FRANCE ➾ Movies",FR: Being The Ricardos
+http://filex.tv:8080/movie/Home329/Sohailhome/169135.mkv
+#EXTINF:-1 tvg-id="" tvg-name="AU: BEIN Sports 1 HD" tvg-logo="" group-title="AU | AUSTRALIA",AU: BEIN Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/499760.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AU: BEIN Sports 1 FHD" tvg-logo="" group-title="AU | AUSTRALIA",AU: BEIN Sports 1 FHD
+http://filex.tv:8080/live/Home329/Sohailhome/499761.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AU: BEIN Sports 2 HD" tvg-logo="" group-title="AU | AUSTRALIA",AU: BEIN Sports 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/499762.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AU: BEIN Sports 2 FHD" tvg-logo="" group-title="AU | AUSTRALIA",AU: BEIN Sports 2 FHD
+http://filex.tv:8080/live/Home329/Sohailhome/499763.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AU: BEIN Sports 3 HD" tvg-logo="" group-title="AU | AUSTRALIA",AU: BEIN Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/499764.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AU: BEIN Sports 3 FHD" tvg-logo="" group-title="AU | AUSTRALIA",AU: BEIN Sports 3 FHD
+http://filex.tv:8080/live/Home329/Sohailhome/499765.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E01
+http://filex.tv:8080/series/Home329/Sohailhome/502739.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E02
+http://filex.tv:8080/series/Home329/Sohailhome/502740.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E03
+http://filex.tv:8080/series/Home329/Sohailhome/502741.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E04
+http://filex.tv:8080/series/Home329/Sohailhome/502742.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E05
+http://filex.tv:8080/series/Home329/Sohailhome/502743.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E06
+http://filex.tv:8080/series/Home329/Sohailhome/502744.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E07
+http://filex.tv:8080/series/Home329/Sohailhome/502745.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E08
+http://filex.tv:8080/series/Home329/Sohailhome/502746.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E09
+http://filex.tv:8080/series/Home329/Sohailhome/502747.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E10
+http://filex.tv:8080/series/Home329/Sohailhome/502748.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E11
+http://filex.tv:8080/series/Home329/Sohailhome/502749.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E12
+http://filex.tv:8080/series/Home329/Sohailhome/502750.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Being Erica S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s8rxITTSps8OWdvs6aSvYqyj2sV.jpg" group-title="ENGLISH SERIES",Being Erica S01 E13
+http://filex.tv:8080/series/Home329/Sohailhome/502751.mkv
+
+# -------- UK Sports --------
+#EXTINF:-1 tvg-id="" tvg-name="NZ | SKY Sports Cricket FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGblnHUtV4s3-_Xsa4X3AUO3pKnjfoFoZRxA&usqp=CAU" group-title="CRICKET ➾",NZ | SKY Sports Cricket FHD
+http://filex.tv:8080/live/Home329/Sohailhome/250199.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="UK: SKY Sports Football HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/860b7e2f2ed148c938115c734f31ef62.png" group-title="SOCCER ➾ FOOTBALL",UK: SKY Sports Football HD
+http://filex.tv:8080/live/Home329/Sohailhome/290377.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="UK: SKY Sports GOLF HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/5acb0ff26afa4f347663d42261af36bf.png" group-title="GOLF➾SPORTS",UK: SKY Sports GOLF HD
+http://filex.tv:8080/live/Home329/Sohailhome/290420.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS HD" tvg-name="UK: SKY Sports Action HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/8c24e752f56cbf20e36f414088013773.png" group-title="UK ➾ SPORTS",UK: SKY Sports Action HD
+http://filex.tv:8080/live/Home329/Sohailhome/495251.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS HD" tvg-name="UK: SKY Sports Arena HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/989d4bde4ee6d3236460b11510e03e5c.png" group-title="UK ➾ SPORTS",UK: SKY Sports Arena HD
+http://filex.tv:8080/live/Home329/Sohailhome/495252.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS F1 SD" tvg-name="UK: SKY Sports F1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/62ec7805e9eb3332ff2a74cd8f99be66.png" group-title="UK ➾ SPORTS",UK: SKY Sports F1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495253.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS MAIN EVENT SD" tvg-name="UK: SKY Sports MAIN Event HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/367ea46b760bdd8955db180204300052.png" group-title="UK ➾ SPORTS",UK: SKY Sports MAIN Event HD
+http://filex.tv:8080/live/Home329/Sohailhome/495254.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS HD" tvg-name="UK: SKY Sports MIX HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/14216659a007f43c908ea7acb0080325.png" group-title="UK ➾ SPORTS",UK: SKY Sports MIX HD
+http://filex.tv:8080/live/Home329/Sohailhome/495255.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS NEWS HD" tvg-name="UK: SKY Sports NEWS HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/429d072a80243dcd3db3c4c941b8f5e0.png" group-title="UK ➾ SPORTS",UK: SKY Sports NEWS HD
+http://filex.tv:8080/live/Home329/Sohailhome/495256.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS RACING FHD" tvg-name="UK: SKY Sports Racing HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/54cd90adcee875ac0369ac5b061d62d6.png" group-title="UK ➾ SPORTS",UK: SKY Sports Racing HD
+http://filex.tv:8080/live/Home329/Sohailhome/495257.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 2 HD" tvg-name="UK: TNT Sports 2 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 2 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495259.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 4 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 4 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495261.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 5 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 5 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495262.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 6 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 6 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495263.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 7 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 7 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495264.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 8 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 8 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495265.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 9 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 9 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495266.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 3 HD" tvg-name="UK: TNT Sports 3 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 3 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495260.m3u8
+#EXTINF:-1 tvg-id="BT SPORT 1 HD" tvg-name="UK: TNT Sports 1 HD" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tnt-sports-uk-us-uk.png" group-title="UK ➾ SPORTS",UK: TNT Sports 1 HD
+http://filex.tv:8080/live/Home329/Sohailhome/495258.m3u8
+#EXTINF:-1 tvg-id="SKY SPORTS HD" tvg-name="UK: SKY Sports Premier League HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/09bb1aded27d31530f3939146dffbc0c.png" group-title="UK ➾ FOOTBALL",UK: SKY Sports Premier League HD
+http://filex.tv:8080/live/Home329/Sohailhome/495240.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LA: SKY Sports HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-06/116ec7962a9e3021b531e9615aa14e9a.png" group-title="Latino",LA: SKY Sports HD
+http://filex.tv:8080/live/Home329/Sohailhome/303402.m3u8
